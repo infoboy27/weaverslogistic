@@ -23,10 +23,10 @@
   "sleep aid": "2026-11-28",
   "kitchen gadget": "2026-11-28",
   "kitchen organizer": "2026-11-28",
-  "coffee accessories": "2026-10-30",
-  "closet organizer": "2026-10-30",
-  "desk accessories": "2026-10-30",
-  "phone accessories": "2026-10-30",
+  "coffee accessories": "2026-11-29",
+  "closet organizer": "2026-11-29",
+  "desk accessories": "2026-11-29",
+  "phone accessories": "2026-11-29",
   "car accessories": "2026-10-31",
   "camping gear": "2026-10-31",
   "beach accessories": "2026-10-31",
@@ -357,6 +357,14 @@
    "escaneados": 9,
    "bloqueado": false,
    "orden": "semillas primero"
+  },
+  {
+   "fecha": "2026-11-29",
+   "semillas": 4,
+   "nuevos": 5,
+   "escaneados": 3,
+   "bloqueado": false,
+   "orden": "cola primero"
   }
  ]
 }
