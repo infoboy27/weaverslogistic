@@ -27,7 +27,7 @@
   "closet organizer": "2026-11-29",
   "desk accessories": "2026-11-29",
   "phone accessories": "2026-11-29",
-  "car accessories": "2026-10-31",
+  "car accessories": "2026-11-30",
   "camping gear": "2026-10-31",
   "beach accessories": "2026-10-31",
   "garden tools": "2026-10-31",
@@ -365,6 +365,14 @@
    "escaneados": 3,
    "bloqueado": false,
    "orden": "cola primero"
+  },
+  {
+   "fecha": "2026-11-30",
+   "semillas": 1,
+   "nuevos": 6,
+   "escaneados": 0,
+   "bloqueado": true,
+   "orden": "semillas primero"
   }
  ]
 }
