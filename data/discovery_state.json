@@ -28,7 +28,7 @@
   "desk accessories": "2026-11-29",
   "phone accessories": "2026-11-29",
   "car accessories": "2026-11-30",
-  "camping gear": "2026-10-31",
+  "camping gear": "2026-12-02",
   "beach accessories": "2026-10-31",
   "garden tools": "2026-10-31",
   "plant pot": "2026-11-01",
@@ -381,6 +381,14 @@
    "escaneados": 0,
    "bloqueado": true,
    "orden": "cola primero"
+  },
+  {
+   "fecha": "2026-12-02",
+   "semillas": 1,
+   "nuevos": 0,
+   "escaneados": 0,
+   "bloqueado": true,
+   "orden": "semillas primero"
   }
  ]
 }
