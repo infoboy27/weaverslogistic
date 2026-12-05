@@ -496,14 +496,14 @@ cardiologist kitchen gadget material recommendations,kitchen gadget,cocina,25400
 latest kitchen gadget,kitchen gadget,cocina,650.0,False,2026-11-28,escaneado,
 kitchen rack organizer,kitchen organizer,cocina,60.0,False,2026-11-28,escaneado,
 closet storage organizer,closet organizer,hogar,60.0,False,2026-11-29,escaneado,
-closet organizer bins,closet organizer,hogar,60.0,False,2026-11-29,pendiente,
-closet organizer hanging,closet organizer,hogar,60.0,False,2026-11-29,pendiente,
+closet organizer bins,closet organizer,hogar,60.0,False,2026-11-29,escaneado,
+closet organizer hanging,closet organizer,hogar,60.0,False,2026-11-29,escaneado,
 ergonomic desk accessories,desk accessories,oficina,170.0,False,2026-11-29,escaneado,
-desk accessories for men,desk accessories,oficina,40.0,False,2026-11-29,pendiente,
+desk accessories for men,desk accessories,oficina,40.0,False,2026-11-29,escaneado,
 western car accessories,car accessories,auto,190.0,False,2026-11-30,escaneado,
 bts car accessories,car accessories,auto,140.0,False,2026-11-30,escaneado,
-car accessories interior,car accessories,auto,60.0,False,2026-11-30,pendiente,
-golf car accessories,car accessories,auto,60.0,False,2026-11-30,pendiente,
+car accessories interior,car accessories,auto,60.0,False,2026-11-30,escaneado,
+golf car accessories,car accessories,auto,60.0,False,2026-11-30,escaneado,
 truck accessories,car accessories,auto,50.0,False,2026-11-30,filtrado,no relacionado con la semilla
 car seat accessories,car accessories,auto,50.0,False,2026-11-30,pendiente,
 accessories for a car,car accessories,auto,40.0,False,2026-11-30,pendiente,
@@ -517,3 +517,6 @@ smart home devices,camping gear,outdoor,32250.0,True,2026-12-02,filtrado,electr�
 organic skincare products,camping gear,outdoor,30350.0,True,2026-12-02,filtrado,no relacionado con la semilla
 weather forecast today,camping gear,outdoor,30000.0,True,2026-12-02,filtrado,no relacionado con la semilla
 remote jobs hiring,camping gear,outdoor,29850.0,True,2026-12-02,filtrado,tienda/intención no-producto
+beach hair accessories,beach accessories,verano,70.0,False,2026-12-05,pendiente,
+garden tools near me,garden tools,jardín,40.0,False,2026-12-05,filtrado,tienda/intención no-producto
+ceramic plant pot,plant pot,jardín,90.0,False,2026-12-05,pendiente,

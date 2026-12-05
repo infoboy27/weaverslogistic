@@ -29,10 +29,10 @@
   "phone accessories": "2026-11-29",
   "car accessories": "2026-11-30",
   "camping gear": "2026-12-02",
-  "beach accessories": "2026-10-31",
-  "garden tools": "2026-10-31",
-  "plant pot": "2026-11-01",
-  "travel accessories": "2026-11-01",
+  "beach accessories": "2026-12-05",
+  "garden tools": "2026-12-05",
+  "plant pot": "2026-12-05",
+  "travel accessories": "2026-12-05",
   "hair accessories": "2026-11-01",
   "skincare tool": "2026-11-01"
  },
@@ -405,6 +405,14 @@
    "escaneados": 0,
    "bloqueado": true,
    "orden": "semillas primero"
+  },
+  {
+   "fecha": "2026-12-05",
+   "semillas": 4,
+   "nuevos": 2,
+   "escaneados": 5,
+   "bloqueado": false,
+   "orden": "cola primero"
   }
  ]
 }
