@@ -33,8 +33,8 @@
   "garden tools": "2026-12-05",
   "plant pot": "2026-12-05",
   "travel accessories": "2026-12-05",
-  "hair accessories": "2026-11-01",
-  "skincare tool": "2026-11-01"
+  "hair accessories": "2026-12-06",
+  "skincare tool": "2026-12-06"
  },
  "runs": [
   {
@@ -413,6 +413,14 @@
    "escaneados": 5,
    "bloqueado": false,
    "orden": "cola primero"
+  },
+  {
+   "fecha": "2026-12-06",
+   "semillas": 2,
+   "nuevos": 1,
+   "escaneados": 5,
+   "bloqueado": false,
+   "orden": "semillas primero"
   }
  ]
 }
