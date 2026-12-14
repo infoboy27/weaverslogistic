@@ -1,7 +1,7 @@
 {
  "seed_log": {
-  "baby essentials": "2026-11-14",
-  "bathroom organizer": "2026-11-14",
+  "baby essentials": "2026-12-14",
+  "bathroom organizer": "2026-12-14",
   "stocking stuffers": "2026-11-21",
   "dog christmas gifts": "2026-11-21",
   "christmas craft kit": "2026-11-21",
@@ -477,6 +477,14 @@
    "escaneados": 0,
    "bloqueado": false,
    "orden": "cola primero"
+  },
+  {
+   "fecha": "2026-12-14",
+   "semillas": 2,
+   "nuevos": 0,
+   "escaneados": 0,
+   "bloqueado": false,
+   "orden": "semillas primero"
   }
  ]
 }
