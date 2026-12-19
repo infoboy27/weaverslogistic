@@ -517,6 +517,14 @@
    "escaneados": 0,
    "bloqueado": false,
    "orden": "semillas primero"
+  },
+  {
+   "fecha": "2026-12-19",
+   "semillas": 0,
+   "nuevos": 0,
+   "escaneados": 0,
+   "bloqueado": false,
+   "orden": "cola primero"
   }
  ]
 }
