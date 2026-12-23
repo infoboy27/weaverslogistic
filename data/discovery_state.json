@@ -6,10 +6,10 @@
   "dog christmas gifts": "2026-12-21",
   "christmas craft kit": "2026-12-21",
   "gifts for knitters": "2026-12-21",
-  "cat christmas gifts": "2026-11-22",
-  "dog bed": "2026-11-22",
-  "dog toy": "2026-11-22",
-  "cat toy": "2026-11-22",
+  "cat christmas gifts": "2026-12-23",
+  "dog bed": "2026-12-23",
+  "dog toy": "2026-12-23",
+  "cat toy": "2026-12-23",
   "dog harness": "2026-11-23",
   "pet grooming": "2026-11-23",
   "craft kit": "2026-11-23",
@@ -539,6 +539,14 @@
    "semillas": 4,
    "nuevos": 10,
    "escaneados": 0,
+   "bloqueado": false,
+   "orden": "cola primero"
+  },
+  {
+   "fecha": "2026-12-23",
+   "semillas": 4,
+   "nuevos": 6,
+   "escaneados": 4,
    "bloqueado": false,
    "orden": "cola primero"
   }
