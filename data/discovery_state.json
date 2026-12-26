@@ -14,7 +14,7 @@
   "pet grooming": "2026-12-24",
   "craft kit": "2026-12-24",
   "knitting kit": "2026-12-24",
-  "diy kit": "2026-11-25",
+  "diy kit": "2026-12-25",
   "sticker": "2026-11-27",
   "yoga accessories": "2026-11-27",
   "gym accessories": "2026-11-27",
@@ -557,6 +557,14 @@
    "escaneados": 10,
    "bloqueado": false,
    "orden": "semillas primero"
+  },
+  {
+   "fecha": "2026-12-25",
+   "semillas": 1,
+   "nuevos": 4,
+   "escaneados": 6,
+   "bloqueado": false,
+   "orden": "cola primero"
   }
  ]
 }
