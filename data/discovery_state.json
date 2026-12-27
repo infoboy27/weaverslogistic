@@ -15,10 +15,10 @@
   "craft kit": "2026-12-24",
   "knitting kit": "2026-12-24",
   "diy kit": "2026-12-25",
-  "sticker": "2026-11-27",
-  "yoga accessories": "2026-11-27",
-  "gym accessories": "2026-11-27",
-  "resistance bands": "2026-11-27",
+  "sticker": "2026-12-27",
+  "yoga accessories": "2026-12-27",
+  "gym accessories": "2026-12-27",
+  "resistance bands": "2026-12-27",
   "massage tool": "2026-11-28",
   "sleep aid": "2026-11-28",
   "kitchen gadget": "2026-11-28",
@@ -573,6 +573,14 @@
    "escaneados": 2,
    "bloqueado": false,
    "orden": "semillas primero"
+  },
+  {
+   "fecha": "2026-12-27",
+   "semillas": 4,
+   "nuevos": 1,
+   "escaneados": 2,
+   "bloqueado": false,
+   "orden": "cola primero"
   }
  ]
 }
