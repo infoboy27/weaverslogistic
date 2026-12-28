@@ -19,10 +19,10 @@
   "yoga accessories": "2026-12-27",
   "gym accessories": "2026-12-27",
   "resistance bands": "2026-12-27",
-  "massage tool": "2026-11-28",
-  "sleep aid": "2026-11-28",
-  "kitchen gadget": "2026-11-28",
-  "kitchen organizer": "2026-11-28",
+  "massage tool": "2026-12-28",
+  "sleep aid": "2026-12-28",
+  "kitchen gadget": "2026-12-28",
+  "kitchen organizer": "2026-12-28",
   "coffee accessories": "2026-11-29",
   "closet organizer": "2026-11-29",
   "desk accessories": "2026-11-29",
@@ -581,6 +581,14 @@
    "escaneados": 2,
    "bloqueado": false,
    "orden": "cola primero"
+  },
+  {
+   "fecha": "2026-12-28",
+   "semillas": 4,
+   "nuevos": 2,
+   "escaneados": 3,
+   "bloqueado": false,
+   "orden": "semillas primero"
   }
  ]
 }
