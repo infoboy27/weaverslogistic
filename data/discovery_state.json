@@ -605,6 +605,14 @@
    "escaneados": 3,
    "bloqueado": false,
    "orden": "semillas primero"
+  },
+  {
+   "fecha": "2026-12-31",
+   "semillas": 0,
+   "nuevos": 0,
+   "escaneados": 1,
+   "bloqueado": false,
+   "orden": "cola primero"
   }
  ]
 }
